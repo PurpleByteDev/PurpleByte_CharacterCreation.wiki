@@ -33,3 +33,8 @@ the UI.
 ![image](https://github.com/user-attachments/assets/a36e57ca-4bb9-45e6-86a0-31101bbd4114)
 ![image](https://github.com/user-attachments/assets/39e68bb0-2906-4e61-9a35-7428f9bfd159)
 
+
+PhotoMode for the admins.
+![image](https://github.com/user-attachments/assets/fede41e9-9bc6-46cc-abec-ec848054bb3b)
+![image](https://github.com/user-attachments/assets/2a3be10a-af5d-4cd3-bcb6-51e84a62888e)
+![image](https://github.com/user-attachments/assets/27e4c6c9-d548-48d6-b00e-bbd4f00797d7)
