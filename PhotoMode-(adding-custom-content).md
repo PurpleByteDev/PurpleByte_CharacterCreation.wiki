@@ -24,15 +24,19 @@ in the dropdown menu you can select the option you are editing.
 you can add ids by:
 
 single digits
+
 ![image](https://github.com/user-attachments/assets/b878758b-a941-4263-951c-e2af30fde8b0)
 
  seperated by a comma ","
+
 ![image](https://github.com/user-attachments/assets/5d11525a-7c9f-4b43-93a8-b250dddc4c9f)
 
  giving it a range "[1-10]"
+
 ![image](https://github.com/user-attachments/assets/b0113f7f-0eb4-486d-9b10-e82d9a3c1ff9)
 
 you can mix ex: "13,15,[16-33]"
+
 ![image](https://github.com/user-attachments/assets/42be127c-9dfd-4c2f-a65f-63dc70f6cc4a)
 
 4. the run button will take the final photos and set them on the PurpleByte_CharacterCreation/NUI/IMG* folder depending on the option.
