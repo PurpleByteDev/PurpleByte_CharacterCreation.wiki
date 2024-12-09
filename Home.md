@@ -12,7 +12,8 @@ this wiki will explain how to install and use the PurpleByte character creation.
 
 This project is focused on the user experience. the player can preview the options before actually choosing them.
 
-#photo2
+![image](https://github.com/user-attachments/assets/d18afd71-6b3d-472e-9025-eb2a9e4f2ac0)
+
 
 ***
 
@@ -28,6 +29,7 @@ The script is composed around three concepts:
 
 the UI.
 
-#multiple photos showing the ui
-
+![image](https://github.com/user-attachments/assets/b3b605f7-10bb-4057-9444-3255c569c6f3)
+![image](https://github.com/user-attachments/assets/a36e57ca-4bb9-45e6-86a0-31101bbd4114)
+![image](https://github.com/user-attachments/assets/39e68bb0-2906-4e61-9a35-7428f9bfd159)
 
