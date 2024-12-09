@@ -1,7 +1,7 @@
 ### In this page i will demonstrate an example on how you can add a new entry for a hair style.
 (you can add faces, skin tones, makeup etc)
 
-1. find the global id. example: the mp_f_freemode_01 model has on the version 3258 of gta v 85 hairstyles. i've added 3 more
+1. find the global id. example: the mp_f_freemode_01 model has on the version 3258 of gta v 86 (0 to 85) hairstyles. i've added 3 more
 meaning the global ids for my 3 hairstyles are 86,87 and 88
 
 ![image](https://github.com/user-attachments/assets/6e1a0b1f-dbe1-4025-b987-347ca70ea1c1)
