@@ -17,7 +17,7 @@ These events are used in the standalone manager and will also be used in the ESX
 
 ## the ped table:
 
-
+```
 pedData = {  
     bodytype = 1 or 0,  
     parent1 = int,  
@@ -63,3 +63,4 @@ pedData = {
     CHEST_HAIR = 1{index = int, opacity = float, color = int},  
     BODY_BLEMISHES = 1{index = int, opacity = float, color = int},  
 }
+```
