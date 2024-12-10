@@ -22,8 +22,8 @@ This project is focused on the user experience. the player can preview the optio
 The script is composed around three concepts:
 
 1. The main UI where you actually create your character (resource name: PurpleByte_CharacterCreation) this is called by an event.
-2. The photo mode, where you can take new photos of added content (hair, faces, skin textures etc) and the script will auto create these new options in the main UI.
-3. The manager. a seperate resource that manages on what to do with the character data (send the newly created character to the DB, applying the character to the player, etc). this manager will be diferent depending on the framework used. for example standalone, esx, qbcore etc.
+2. The photo mode is where you can take new photos of added content (hair, faces, skin textures etc) and this script will load them into the main UI.  
+3. The manager, a seperate resource that manages on what to do with the character data (ex: send the newly created character to the DB, applying the character to the player, etc). This manager will be diferent depending on the framework used (ex: standalone, esx, qbcore etc).
 
 ***
 
