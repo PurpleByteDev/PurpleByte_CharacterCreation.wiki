@@ -1,10 +1,10 @@
 The main script, PurpleByte_CharacterCreation, has a few events that can be called.
-These events are used in the standalone manager and will also be used in the ESX and QBcore managers, if you want to make your own this page will show you how.
+These events are used in the standalone manager and will also be used in the ESX and QBcore managers, if you want to make your own, this page will show you how.
 
 ## client events:
 ### we can call these events on a client
 "PurpleByte_CharacterCreation:OpenCharacterCreator"     -> opens the character creator  
-"PurpleByte_CharacterCreation:OpenCharacterCreatorEdit" -> opens the character editor. needs a mp_f_freemode_01 or mp_m_freemode_01 model  
+"PurpleByte_CharacterCreation:OpenCharacterCreatorEdit" -> opens the character editor. needs a "mp_f_freemode_01" or "mp_m_freemode_01" model  
 "PurpleByte_CharacterCreation:ApplyCharacterData"       -> needs to be sent a table with the ped data and applies to the player  
 
 ### the script does not fire any client side events
