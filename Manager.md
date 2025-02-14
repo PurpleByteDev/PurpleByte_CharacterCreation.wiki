@@ -3,9 +3,10 @@ These events are used in the standalone manager and will also be used in the ESX
 
 ## client events:
 ### we can call these events on a client
-"PurpleByte_CharacterCreation:OpenCharacterCreator"     -> opens the character creator  
-"PurpleByte_CharacterCreation:OpenCharacterCreatorEdit" -> opens the character editor. needs a "mp_f_freemode_01" or "mp_m_freemode_01" model  
-"PurpleByte_CharacterCreation:ApplyCharacterData"       -> needs to be sent a table with the ped data and applies to the player  
+"PurpleByte_CharacterCreation:OpenCharacterCreator"                -> opens the character creator  
+"PurpleByte_CharacterCreation:OpenCharacterCreatorEdit"            -> opens the character editor. needs a "mp_f_freemode_01" or "mp_m_freemode_01" model  
+"PurpleByte_CharacterCreation:ApplyCharacterData"                  -> needs to be sent a table with the ped data and applies to the player  
+"PurpleByte_CharacterCreation:ApplyCharacterDataToPlayerPed"       -> needs to be sent a table with the ped data and applies to the player ped
 
 ### the script does not fire any client side events
 
