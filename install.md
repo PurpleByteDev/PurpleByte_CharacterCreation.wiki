@@ -16,6 +16,9 @@ ensure PurpleByte_CharacterCreation
 
 ensurePurpleByte_CharacterCreation_STANDALONE  |  PurpleByte_CharacterCreation_QBcore  |  PurpleByte_CharacterCreation_ESX
 
+![image](https://github.com/user-attachments/assets/3005330a-9052-419a-bcb0-c289437ec96a)
+
+
 now depending on the framework some more steps are needed.
 
 **Standalone**:
