@@ -1,5 +1,9 @@
 after buying you can download your assets here: https://portal.cfx.re/assets/granted-assets
 
+screenshot-basic: https://github.com/citizenfx/screenshot-basic
+
+**in order to use photoMode you need screenshot-basic running before PurpleByte_CharacterCreation**
+
 ![image](https://github.com/user-attachments/assets/062b74fb-3a49-4a9f-9f12-33c133e9e164)
 
 then you need a manager (standalone|qbcore|esx)
@@ -30,6 +34,3 @@ you need to comment out an event at "resources\\[qb]\qb-clothing\client\main.lua
 "qb-clothes:client:CreateFirstCharacter"
 
 ![image](https://github.com/user-attachments/assets/e8fe8919-e166-4ec6-9a94-27e30d89c0d7)
-
-
-**in order to use photoMode you need screenshot-basic running before PurpleByte_CharacterCreation**
