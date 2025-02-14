@@ -22,7 +22,7 @@ now depending on the framework some more steps are needed.
 you are done.
 
 **qbcore**:
-you need to comment out an event at "resources\[qb]\qb-clothing\client\main.lua"
+you need to comment out an event at "resources\\[qb]\qb-clothing\client\main.lua"
 
 "qb-clothes:client:CreateFirstCharacter"
 
