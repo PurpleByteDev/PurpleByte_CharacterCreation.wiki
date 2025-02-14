@@ -18,10 +18,10 @@ ensurePurpleByte_CharacterCreation_STANDALONE  |  PurpleByte_CharacterCreation_Q
 
 now depending on the framework some more steps are needed.
 
-Standalone:
+**Standalone**:
 you are done.
 
-qbcore:
+**qbcore**:
 you need to comment out an event at "resources\[qb]\qb-clothing\client\main.lua"
 
 "qb-clothes:client:CreateFirstCharacter"
