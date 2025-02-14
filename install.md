@@ -30,3 +30,6 @@ you need to comment out an event at "resources\\[qb]\qb-clothing\client\main.lua
 "qb-clothes:client:CreateFirstCharacter"
 
 ![image](https://github.com/user-attachments/assets/e8fe8919-e166-4ec6-9a94-27e30d89c0d7)
+
+
+**in order to use photoMode you need screenshot-basic running before PurpleByte_CharacterCreation**
