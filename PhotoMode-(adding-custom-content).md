@@ -1,6 +1,8 @@
 ### In this page i will demonstrate an example on how you can add a new entry for a hair style.
 (you can add faces, skin tones, makeup etc)
 
+in order to use photomode the user needs to have the ACE permission "purplebyte.photomode"
+
 1. find the global id. example: the mp_f_freemode_01 model has on the version 3258 of gta v 86 (0 to 85) hairstyles. i've added 3 more
 meaning the global ids for my 3 hairstyles are 86,87 and 88
 
