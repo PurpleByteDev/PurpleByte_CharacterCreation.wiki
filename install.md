@@ -36,3 +36,13 @@ you need to comment out an event at "resources\\[qb]\qb-clothing\client\main.lua
 you can find the event by pressing CTRL + F inside the main.lua file and search by "qb-clothes:client:CreateFirstCharacter"
 
 ![image](https://github.com/user-attachments/assets/e8fe8919-e166-4ec6-9a94-27e30d89c0d7)
+
+in qb-clothing config.lua delete shop type barber:
+
+![image](https://github.com/user-attachments/assets/6c151e63-911f-4659-a472-eed33429ce80)
+
+
+
+
+video tutorial:
+https://www.youtube.com/watch?v=h_ashKIRfos
